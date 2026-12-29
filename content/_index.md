@@ -53,7 +53,7 @@ My experiences in full-stack development, IoT and real-time 3D rendering taught 
         Download my Résumé &darr;
     </a>
     <a href="/projects" style="margin-left: 20px">
-        Check my projects here &rarr;
+        My projects &rarr;
     </a>
 </div>
 
