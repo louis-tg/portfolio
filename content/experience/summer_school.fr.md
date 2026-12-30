@@ -1,6 +1,6 @@
 +++
 title = "Moniteur d'accueil pour la summer school"
-description = "J'ai participé à l'organisation et à la gestion logistique de la summer school"
+description = "Participation à l'organisation et à la gestion logistique de la summer school"
 weight = 3
 
 [extra]
